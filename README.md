@@ -73,4 +73,10 @@ Para actualizar un animal tendremos que pulsar el botón de actualizar en la col
 // Video llendo a la ventana actualización
 
 <br><br>
-En la página verás los campos del animal que quieres actualizar y podrás editarlo 
+En la página verás los campos del animal que quieres actualizar y podrás editarlo.
+<br><br>
+// Video actualizando los datos
+<br><br>
+<br><br>
+
+Si queréis probar la aplicación podréis ir al siguiente enlace: //enlace-subida
