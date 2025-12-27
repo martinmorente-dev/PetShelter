@@ -1,0 +1,6 @@
+{
+    "name": "app/src",
+    "require": {
+        "twig/twig": "^3.0"
+    }
+}

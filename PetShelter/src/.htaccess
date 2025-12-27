@@ -1,0 +1,13 @@
+RewriteEngine On
+
+RewriteRule ^auth/close$         index.php?controller=AuthController&method=closeSession              [QSA,L]
+RewriteRule ^auth$               index.php?controller=AuthController&method=index              [QSA,L]
+RewriteRule ^dashboard$          index.php?controller=AuthController&method=index              [QSA,L]
+RewriteRule ^list$               index.php?controller=PetController&method=list                [QSA,L]
+RewriteRule ^deletePet$          index.php?controller=PetController&method=eliminatePetById    [QSA,L]
+RewriteRule ^updatePet$          index.php?controller=PetController&method=updatePetById       [QSA,L]
+RewriteRule ^insertDog$          index.php?controller=PetController&method=insertPet           [QSA,L]
+
+
+# Rule to deny access to the views folder
+RewriteRule ^views/ - [F,L]

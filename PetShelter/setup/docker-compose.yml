@@ -1,0 +1,22 @@
+services:
+  web: # web image
+    build: . # Indicates that it would be generated after the dockerfile instructions
+    container_name: PetShelter # Container name
+    ports:
+      - "8080:80" # Port mapping
+    volumes:
+      - ../src:/var/www/html # Indicates that a local folder would be copied to a virtual route
+    command: bash -c "composer init --no-interaction --name=app/src && composer require twig/twig:^3.0 && apache2-foreground"
+    depends_on:
+      - db # Indicates this container (php) depends on a db container
+
+  db: # DB icontainer
+    image: mysql:8.0 # image 
+    container_name: mysql
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    environment:
+      MYSQL_DATABASE: petshelter
+      MYSQL_ROOT_PASSWORD: dwese-root-2025
+    ports:
+      - "5432:3306" # Port mapping

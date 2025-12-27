@@ -1,0 +1,61 @@
+
+h1
+{
+    text-align: center;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0.2px 3px rgba(0, 0, 0, 0.3);
+    background-color: white;
+}
+
+.link-card
+{
+    transition: ease-in-out 0.5s;
+    cursor: pointer;
+}
+
+
+.link-card:hover
+{
+    transform: scale(1.1);
+}
+
+
+.card-content
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+
+#container > a
+{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.card-header
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-header > img
+{
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+}
+

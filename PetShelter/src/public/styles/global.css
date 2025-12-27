@@ -1,0 +1,107 @@
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+header
+{
+    display: flex;
+    width: 100%;
+    background-color: var(--backgroud-color);
+    height: 62px;
+    justify-content: space-between;
+
+    .header__user
+    {
+        margin-right: 40px;
+        text-align: center;
+        align-items: center;
+        display: flex;
+        gap: 20px;
+        height: 100%;
+
+        .header__user-container
+        {
+            display: flex;
+            gap: 20px;
+        }
+
+        .header__user-close
+        {
+            color: rgb(199, 199, 199);
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.5s ease-in-out;
+        }
+        
+        .header__user-close:hover
+        {
+            color: rgb(255, 255, 255);
+        }
+        
+
+        img
+        {
+            width: 30px;
+            height: 30px;
+        }
+    
+        .user
+        {
+            color: white;
+        }
+    }
+}
+
+#header-left
+{
+    flex-shrink: 0;
+}
+
+.logo-small
+{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+nav
+{
+    display: flex;
+    width: auto;
+    margin: 20px;
+    gap: 10px;
+}
+
+nav > p 
+{
+    color: white;
+    font-weight: bold;
+}
+
+#container
+{
+    background-image: url("../img/Fondo-Huellas.png");
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    padding: 40px;
+}
+
+footer
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 75px;
+    color: white;
+    background-color: var(--backgroud-color);
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,79 @@
+form
+{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form > input
+{
+    height: 30px;
+    width: 200px;
+    margin: 10px;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px black;
+    z-index: 999;
+    background-color: white;
+    transition: ease-in-out 0.5s;
+}
+
+.card-header
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card-header > img
+{
+    width: 60px;
+    object-fit: cover;
+    padding: 10px;
+}
+
+
+button
+{
+    width: 100px;
+    height: 40px;
+    margin: 10px;
+    transition: ease-in 0.3s;
+    background-color: #92f8fd;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 2px 2px 2px black;
+}
+
+button:hover
+{
+    transform: translateY(-2px);
+}
+
+button:active
+{
+    background-color: #5a9699;
+    transform: translateY(2px);
+}
+
+.error
+{
+    border: 2px solid red;
+    background-color: rgb(117, 30, 30);
+    color: white;
+    width: 250px;
+    border-radius: 10px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+}
