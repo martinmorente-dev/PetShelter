@@ -2,6 +2,8 @@
 
 namespace utils;
 
+use DateTime;
+
 final class Request
 {
     private function __construct() {}
@@ -85,8 +87,15 @@ final class Request
         unset($dataSended['id']);
 
         if ($dataSended['state'] != 'acogida') unset($old['fosterCares']);
-
+        else {
+            foreach (['dateInit', 'dateEnd'] as $campo)
+                if (empty($dataSended[$campo])) {
+                    unset($dataSended[$campo]);
+                    unset($old[$campo]);
+                }
+        }
         $changed = array_diff_assoc($dataSended, $old);
+
 
         return empty($changed) ? false : $changed;
     }
@@ -102,9 +111,8 @@ final class Request
     {
         $parts = [];
 
-        foreach ($data as $column => $item)
-        {
-            if($column != 'dateInit' || $column != 'dateEnd')
+        foreach ($data as $column => $item) {
+            if ($column != 'dateInit' || $column != 'dateEnd')
                 $parts[] = "$column = :$column";
         }
 

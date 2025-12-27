@@ -199,22 +199,24 @@ class Pet
 
         $petData = $data;
         
-        if (isset($data['state']) && $data['state'] == 'acogida') {
+        if (isset($data['dateInit']) || isset($data['dateEnd']))
             FosterCare::updateFosterCareById($id, $data);
+        else
+        {
+            unset($petData['dateInit'], $petData['dateEnd']);
+            
+            $clause = Request::setUpdateClause($petData);
+            
+            $query = $db->prepare("UPDATE pet SET $clause WHERE id = :id");
+            
+            $query->bindParam(":id", $id, PDO::PARAM_INT);
+
+            foreach ($petData as $column => $item) {
+                $query->bindParam(":$column", $item);
+            }
+            
+            $query->execute();
         }
-
-        unset($petData['dateInit'], $petData['dateEnd']);
-        $clause = Request::setUpdateClause($petData);
         
-
-        $query = $db->prepare("UPDATE pet SET $clause WHERE id = :id");
-        
-        $query->bindParam(":id", $id, PDO::PARAM_INT);
-
-        foreach ($petData as $column => $item) {
-            $query->bindParam(":$column", $item);
-        }
-
-        $query->execute();
     }
 }

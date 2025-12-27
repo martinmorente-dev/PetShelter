@@ -4,6 +4,7 @@ namespace controllers;
 
 use models\Pet;
 use controllers\TwigController;
+use DateTime;
 use Exception;
 use models\FosterCare;
 use utils\Request;
@@ -71,7 +72,7 @@ class PetController extends TwigController
         {
             $idPet = Request::get('idPet');
             $data = Pet::getPetById($idPet);
-            $this->render('updatePet.twig', ["pet" => $data]);
+            $this->render('updatePet.twig', ["pet" => $data[0]]);
         }
         else
         {
@@ -83,7 +84,7 @@ class PetController extends TwigController
             {
                 $this->render('updatePet.twig', [
                     'error' => "Necesitas cambiar datos para actualizar",
-                    "pet" => $pastData
+                    "pet" => $pastData[0]
                 ]);
             }
             else
@@ -92,10 +93,17 @@ class PetController extends TwigController
                 $newState = isset($dataToUpdate['state']) ? strtolower($dataToUpdate['state']) : $oldState;
 
                 if ($oldState === 'acogida' && $newState !== 'acogida')
+                {
+                    Pet::updatePetById($dataToUpdate, $id);
                     FosterCare::deleteFosterCareById($id);
-                else if (isset($dataToUpdate['state']) && $newState === 'acogida')
-                    FosterCare::updateFosterCareById($id, $dataToUpdate);
-                Pet::updatePetById($dataToUpdate, $id);
+                }
+                else if ($newState == 'acogida' && $oldState != 'acogida')
+                {
+                    Pet::updatePetById($dataToUpdate, $id);
+                    Request::redirectTo('list');
+                }
+                else
+                    Pet::updatePetById($dataToUpdate, $id);
                 Request::redirectTo('list');
             }
         }
