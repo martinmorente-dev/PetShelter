@@ -78,4 +78,4 @@ On this page, you’ll see the fields of the animal you want to update and will 
 <br><br>
 <br><br>
 
-If you want to try out the application, you can visit the following link: //uploaded-link
+If you want to try out the application, you can visit the following link: [//petShelter](http://pet-shelter-martin.duckdns.org/)
