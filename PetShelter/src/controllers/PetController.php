@@ -100,10 +100,15 @@ class PetController extends TwigController
                 else if ($newState == 'acogida' && $oldState != 'acogida')
                 {
                     Pet::updatePetById($dataToUpdate, $id);
+                    FosterCare::updateFosterCareById($id, $dataToUpdate);
                     Request::redirectTo('list');
                 }
                 else
+                {
+                    if(isset($dataToUpdate['dateInit']) || isset($dataToUpdate['dateEnd']))
+                        FosterCare::updateFosterCareById($id, $dataToUpdate);
                     Pet::updatePetById($dataToUpdate, $id);
+                }
                 Request::redirectTo('list');
             }
         }

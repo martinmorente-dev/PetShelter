@@ -34,7 +34,7 @@ class FosterCare
         @param int $idPet
         @retrun bool
     */
-    public static function getFosterCareById(int $idPet): bool 
+    public static function getFosterCareById(int $idPet): bool
     {
         $db = DB::getInstance()->getConection();
         $query = $db->prepare("SELECT 1 FROM foster_care WHERE petId = :idPet");
@@ -81,26 +81,27 @@ class FosterCare
     {
         $db = DB::getInstance()->getConection();
 
-        $fosterData = $data;
-
-        unset($fosterData['state']);
+        foreach ($data as $column => $item) {
+            if ($column == 'dateInit' || $column == 'dateEnd')
+                $fosterData[$column] = $item;
+        }
 
         if (!self::getFosterCareById($idPet))
             self::insertFosterCare($idPet, $fosterData);
-        else
+        if (!empty($fosterData))
         {
-            $clause = Request::setUpdateClause($fosterData);
+            $setClause = [];
+            $params = [':petId' => $idPet];
 
-            $db = DB::getInstance()->getConection();
+            foreach ($fosterData as $column => $value)
+            {
+                $setClause[] = "$column = :$column";
+                $params[":$column"] = $value;
+            }
 
-            $query = $db->prepare("UPDATE foster_care SET $clause WHERE petId = :petId");
-
-            $query->bindParam(":petId", $idPet, PDO::PARAM_INT);
-
-            foreach ($fosterData as $column => $item)
-                $query->bindParam(":$column", $item);
-
-            $query->execute();
+            $sql = "UPDATE foster_care SET " . implode(', ', $setClause) . " WHERE petId = :petId";
+            $query = $db->prepare($sql);
+            $query->execute($params);
         }
     }
 

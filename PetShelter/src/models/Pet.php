@@ -197,12 +197,16 @@ class Pet
     {
         $db = DB::getInstance()->getConection();
 
+        foreach($data as $column => $item)
+        {
+            if($column == 'dateInit' || $column == 'dateEnd')
+                unset($data[$column]);
+        }
+
         $petData = $data;
 
-        if (isset($data['dateInit']) || isset($data['dateEnd'])) {
-            FosterCare::updateFosterCareById($id, $data);
-            unset($petData['dateInit'], $petData['dateEnd']);
-        } else {
+        if(!empty($petData))
+        {
             $clause = Request::setUpdateClause($petData);
 
             $query = $db->prepare("UPDATE pet SET $clause WHERE id = :id");
