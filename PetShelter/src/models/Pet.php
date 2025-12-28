@@ -198,25 +198,25 @@ class Pet
         $db = DB::getInstance()->getConection();
 
         $petData = $data;
-        
-        if (isset($data['dateInit']) || isset($data['dateEnd']))
+
+        if (isset($data['dateInit']) || isset($data['dateEnd'])) {
             FosterCare::updateFosterCareById($id, $data);
-        else
-        {
             unset($petData['dateInit'], $petData['dateEnd']);
-            
+        } else {
             $clause = Request::setUpdateClause($petData);
-            
+
             $query = $db->prepare("UPDATE pet SET $clause WHERE id = :id");
-            
+
             $query->bindParam(":id", $id, PDO::PARAM_INT);
 
-            foreach ($petData as $column => $item) {
-                $query->bindParam(":$column", $item);
+            foreach ($petData as $column => $item)
+            {
+                if (is_numeric($item))
+                    $query->bindValue(":$column", (int)$item, PDO::PARAM_INT);
+                else
+                    $query->bindValue(":$column", $item, PDO::PARAM_STR);
             }
-            
             $query->execute();
         }
-        
     }
 }
