@@ -3,10 +3,12 @@
 <img width="257" height="210" alt="Captura desde 2025-12-27 13-51-07" src="https://github.com/user-attachments/assets/d67df09c-ee6f-43ba-a487-ed93eaf6d208" />
 <br><br>
 
-## Indice
+## Index
 
 - [Description](#description)
-- [Project proppouse](#propose-of-the-project)
+- [Propose of the project](#propose-of-the-project)
+- [Tutorial](#tutorial)
+
 <br><br>
 ## Description
 Is an administration panel for an animal shelter which can list, create, update and delete the pets and also can administrate which animals are in foster care. Developped by Martín Morente Vargas
@@ -18,65 +20,54 @@ This project has the proppose of showing all my adquired knowledge with php:8.4 
 <br><br>
 ## Tutorial
 
-### Application innitialization
-Cuando inicializas la aplicación por primera te saltará la pantalla de login debido a que no has iniciado sesión.
-Para iniciar sesión tendrás que introducir un nickname seguido de una contraseña, dichos información está descrita en el archivo init.sql tabla usuarios. Una vez realizado esto nos saltará la pantalla de dashboard.
-<br><br>
+### Application initialization
+When you start the application for the first time, the login screen will appear because you haven't logged in yet.<br>
+To log in, you will need to enter a nickname followed by a password. This information can be found in the init.sql file under the users table. Once you’ve done this, the dashboard screen will appear.<br><br>
 
 // Video
 <br><br>
 
 ### Dashboard
 
-Una vez dentro de la aplicación podremos observar que tenemos el icono situado arriba a la izquierda seguido a su derecha del nombre del usuario con el cual te logeaste con un enlace de cerrar sesión, dicho el cual cuando lo pulsas te cerrará la sesión y te redirigirá a la pantalla de login nuevamente.
-<br><br>
+Once inside the application, you will notice an icon located at the top left, followed by, on its right, the username of the account you logged in with and a logout link. When you click this link, it will log you out and redirect you back to the login screen.<br><br>
 // Video
 
-
 <br><br>
-### Administration pannel
+### Administration panel
 
-Para entrar en el panel tendremos que pulsar en la card que tendremos en el centro del dashboard. Una vez pulsada nos llevará a la pantalla de administración el cuál veremos una tabla en el que se mostrarán los animales que hay en este momento.<br>
-En esta ventana podremos crear, borrar y actualizar a nuestros animales.
-<br><br>
+To access the panel, you must click on the card located in the center of the dashboard. Once clicked, it will take you to the administration screen, where you will see a table displaying the animals currently available.<br>
+In this window, you can create, delete, and update your animals.<br><br>
 // IMG
 
 <br><br>
 
 #### Add a new animal
-Para añadir un nuevo animal podremos observar que tendremos unos campos rellenables en el tope de la tabla los cuáles podremos indicar el nombre, especie, edad, tiempo, estado, fecha inicio y fecha fin.
+To add a new animal, you’ll see fillable fields at the top of the table where you can specify the name, species, age, time period, status, start date, and end date.<br>
 <br>
-<br>
-El campo tiempo es un desplegable que nos indica si la edad es en años, meses o días. Seguido tenemos el campo estado que es otro desplegable que indica si el animal está adoptado no adoptado o en acogida. Al seleccionar en acogida veremos como los campos fecha inicio y fin se desbloquearán para poder rellenarlos.<br>
-Una vez que se rellenemos los campos solo tendrás que pulsar el botón añadir y automáticamente verás el nuevo animal agregado en la tabla.
-<br><br>
+The “time” field is a dropdown that lets you indicate whether the age is in years, months, or days. Next, the “status” field is another dropdown that allows you to choose whether the animal is adopted, not adopted, or in foster care. When selecting “in foster care,” the start and end date fields will unlock so you can fill them in.<br>
+Once you’ve completed all fields, simply click the “Add” button, and you’ll automatically see the new animal appear in the table.<br><br>
 
-// Video agregación sin acogida
+// Video adding without foster care
 
 <br><br>
 
-// Video agregación con acogida
+// Video adding with foster care
 <br><br>
-
 
 #### Eliminate an animal
-Para borrar un animal simplemente tendremos que pulsar el botón elminar en la columna de acciones
+To delete an animal, simply click the “Delete” button in the actions column.<br><br>
+// Video deleting animal
 <br><br>
-// Video borrando animal
-<br><br>
-
 
 #### Update an animal
-Para actualizar un animal tendremos que pulsar el botón de actualizar en la columna de acciones el cuál nos mandará a una nueva pantalla en el cual podremos actualizar los campos.
-<br><br>
+To update an animal, click the “Update” button in the actions column, which will take you to a new screen where you can modify the fields.<br><br>
 
-// Video llendo a la ventana actualización
+// Video going to update page
 
 <br><br>
-En la página verás los campos del animal que quieres actualizar y podrás editarlo.
-<br><br>
-// Video actualizando los datos
+On this page, you’ll see the fields of the animal you want to update and will be able to edit them.<br><br>
+// Video updating data
 <br><br>
 <br><br>
 
-Si queréis probar la aplicación podréis ir al siguiente enlace: //enlace-subida
+If you want to try out the application, you can visit the following link: //uploaded-link
