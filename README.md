@@ -24,20 +24,25 @@ This project has the proppose of showing all my adquired knowledge with php:8.4 
 When you start the application for the first time, the login screen will appear because you haven't logged in yet.<br>
 To log in, you will need to enter a nickname followed by a password. This information can be found in the init.sql file under the users table. Once you’ve done this, the dashboard screen will appear.<br><br>
 
-// Video
+![login](https://github.com/user-attachments/assets/3cf04bdd-afe3-476d-8e9b-fe434fb0fd07)
+
 <br><br>
 
 ### Dashboard
 
 Once inside the application, you will notice an icon located at the top left, followed by, on its right, the username of the account you logged in with and a logout link. When you click this link, it will log you out and redirect you back to the login screen.<br><br>
-// Video
+
+
+![Grabacindepantalladesde2025-12-2811-44-54-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/880a6691-29b9-44f2-8d64-906b3c85c2db)
 
 <br><br>
 ### Administration panel
 
 To access the panel, you must click on the card located in the center of the dashboard. Once clicked, it will take you to the administration screen, where you will see a table displaying the animals currently available.<br>
 In this window, you can create, delete, and update your animals.<br><br>
-// IMG
+
+  
+<img width="1913" height="948" alt="Captura desde 2025-12-28 11-48-00" src="https://github.com/user-attachments/assets/7fcc5ab5-b245-435c-976d-a368f4b5e1e2" />
 
 <br><br>
 
@@ -47,22 +52,28 @@ To add a new animal, you’ll see fillable fields at the top of the table where 
 The “time” field is a dropdown that lets you indicate whether the age is in years, months, or days. Next, the “status” field is another dropdown that allows you to choose whether the animal is adopted, not adopted, or in foster care. When selecting “in foster care,” the start and end date fields will unlock so you can fill them in.<br>
 Once you’ve completed all fields, simply click the “Add” button, and you’ll automatically see the new animal appear in the table.<br><br>
 
-// Video adding without foster care
+![Grabacindepantalladesde2025-12-2811-48-46-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e0649290-4cc2-45e6-a560-99a8c6330a48)
+
 
 <br><br>
 
-// Video adding with foster care
+
+![Grabacindepantalladesde2025-12-2811-55-01-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/36188894-a9d0-4559-9001-a1c47286fa84)
+
 <br><br>
 
 #### Eliminate an animal
 To delete an animal, simply click the “Delete” button in the actions column.<br><br>
-// Video deleting animal
+
+![Grabacindepantalladesde2025-12-2811-56-11-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/c246d33a-fa8e-48cf-a6cd-d8013e7d7f88)
+
 <br><br>
 
 #### Update an animal
 To update an animal, click the “Update” button in the actions column, which will take you to a new screen where you can modify the fields.<br><br>
 
-// Video going to update page
+
+
 
 <br><br>
 On this page, you’ll see the fields of the animal you want to update and will be able to edit them.<br><br>
