@@ -70,13 +70,11 @@ To delete an animal, simply click the “Delete” button in the actions column.
 <br><br>
 
 #### Update an animal
-To update an animal, click the “Update” button in the actions column, which will take you to a new screen where you can modify the fields.<br><br>
-
-
-
-
-<br><br>
+To update an animal, click the “Update” button in the actions column, which will take you to a new screen where you can modify the fields.<br>
 On this page, you’ll see the fields of the animal you want to update and will be able to edit them.<br><br>
+
+
+![Grabacindepantalladesde2025-12-2813-07-01-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/fca055ac-4158-408c-9fa3-b789a49c0af1)
 // Video updating data
 <br><br>
 <br><br>
